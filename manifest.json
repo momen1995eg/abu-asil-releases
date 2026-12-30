@@ -1,6 +1,6 @@
 {
-  "version": "1.4.1",
-  "url": "https://raw.githubusercontent.com/momen1995eg/abu-asil-releases/main/AbuAsil-1.4.1.exe",
-  "sha256": "4ddd2b2eecc653540b81c2e9c99d4c4199c62085feb03204ee73e06bb5c1dd51",
-  "notes": "تقرير «أرصدة العملاء شهر بشهر» مع اختيار السنة فوق الشبكة، وإصلاح فتح قاعدة البيانات القديمة، ومصدر التحديث الافتراضي، وسجل أخطاء مفصّل."
+  "version": "1.5.0",
+  "url": "https://raw.githubusercontent.com/momen1995eg/abu-asil-releases/main/AbuAsil-1.5.0.exe",
+  "sha256": "1e686229bd3adbd93c034f8bfe8837511801556a5055bae760a0f5722239f88d",
+  "notes": "لصق من إكسل في الحركات والعملاء، واسترجاع نسخة احتياطية، ونسخة تلقائية كل يوم، وتقرير أرصدة العملاء شهر بشهر."
 }
