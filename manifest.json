@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "url": "https://raw.githubusercontent.com/momen1995eg/abu-asil-releases/main/AbuAsil-1.5.0.exe",
-  "sha256": "1e686229bd3adbd93c034f8bfe8837511801556a5055bae760a0f5722239f88d",
-  "notes": "لصق من إكسل في الحركات والعملاء، واسترجاع نسخة احتياطية، ونسخة تلقائية كل يوم، وتقرير أرصدة العملاء شهر بشهر."
+  "version": "1.6.0",
+  "url": "https://raw.githubusercontent.com/momen1995eg/abu-asil-releases/main/AbuAsil-1.6.0.exe",
+  "sha256": "fe769636ab725b437cac01765e7d47bc47488d7fff4f1378566ece9ad00fd7be",
+  "notes": "صفحة «مستندات العملاء» بدل «الحركات»، وإدخال سريع بالكيبورد، مع لصق من إكسل واسترجاع النسخة."
 }
