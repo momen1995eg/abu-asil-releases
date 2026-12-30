@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
-  "url": "https://raw.githubusercontent.com/momen1995eg/abu-asil-releases/main/AbuAsil-1.3.0.exe",
-  "sha256": "e652f59caa5e758cad39820352c1ecea0c2fad95539ed51bc7c867f0cc69f219",
-  "notes": "إصلاح فتح قاعدة البيانات القديمة (عمود المرجع)، وملف الإعدادات القديم بقى بياخد مصدر التحديث الافتراضي، وسجل أخطاء وشاشة خطأ مفصّلة."
+  "version": "1.4.0",
+  "url": "https://raw.githubusercontent.com/momen1995eg/abu-asil-releases/main/AbuAsil-1.4.0.exe",
+  "sha256": "2d59b1b6f138494d359765330f5084b46b4728e20a4dc0ef3b800e37f4d70575",
+  "notes": "تقرير «أرصدة العملاء شهر بشهر»، وإصلاح فتح قاعدة البيانات القديمة، وملف الإعدادات القديم بقى بياخد مصدر التحديث الافتراضي، وسجل أخطاء مفصّل."
 }
